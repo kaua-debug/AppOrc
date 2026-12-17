@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OrçaElétrica</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header class="topo">
+
+        <h1>Orça <span>Elétrica</span></h1>
+        <p>Orçamento rápido de materiais e mão de obra </p>
+    </header>
+
+    <main class="card">
+        <section class="card">
+        <h2>Dados do Cliente</h2>
+        <div class="grid-9">
+            <input type="text" id="cliente" placeholder="Nome do cliente ">
+            <input type="text" id="obra"placeholder="Descrição / Local da obra">
+        </div>
+    </section>
+
+        <!--Adicionar Item-->
+        <section class="card">
+
+            <h2>Adicionar Item</h2>
+            <div class="grid-4">
+                <select id="tipo">
+                    <option value="Material">Material</option>
+                    <option value="Mão de obra">Mão de Obra</option>
+                </select>
+                <input type="text" id="nome" placeholder="Ex: Cabo 2,5mm ou tomada">
+                <input type="number" id="qtd" placeholder="Preço (R$)" min="0" step="0.01">
+            </div>
+            <button id="btn-adicinar" class="btn-dourado">+ Adicionar ao orçamento</button>
+        </section>
+        <!--Catálogo Rápido-->
+
+        <section class="card">
+
+            <h2>Atalhos Rápidos (Clique para adicionar)</h2>
+            <div id="catalogo-rapido" class="catalogo-grid"></div>
+        </section>
+
+        <!--Lista e Total-->
+
+        <section class="card">
+
+            <h2>Itens do Orçamento</h2>
+            <div id="lista-itens" class="lista"></div>
+
+            <div class="total-box">
+                <span>Total Geral:</span>
+                <strong id=" total-geral">R$ 0,00</strong>
+            </div>
+
+            <div class="acoes">
+                <button id="btn-whatsapp" class="btn-dourado">Copiar para WhatsApp</button>
+                <button id="btn-limpar" class=" btn-secundario">Limpar tudo</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
